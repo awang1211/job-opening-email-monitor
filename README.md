@@ -7,6 +7,15 @@ Save career pages or job descriptions, monitor text changes, and receive email s
 
 [中文说明](README.zh-CN.md) · [Setup guide](docs/SETUP.md) · [Architecture](docs/ARCHITECTURE.md) · [Privacy](PRIVACY.md)
 
+## User guides (PDF)
+
+Click a PDF below for illustrated installation, configuration, and usage instructions:
+
+- [English User Guide (PDF)](docs/USER-GUIDE.en.pdf)
+- [中文用户指南（PDF）](docs/USER-GUIDE.zh-CN.pdf)
+
+The guides currently use demo screenshots rendered from the extension interface.
+
 ## Features
 
 - Save, edit, pin, and remove monitored URLs; optionally filter text by keywords.
