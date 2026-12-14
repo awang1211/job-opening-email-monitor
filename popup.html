@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Job Opening Email Monitor</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="popup">
+    <header>
+      <h1>Job Monitor</h1>
+      <button id="openOptions" type="button">设置</button>
+    </header>
+
+    <section class="box">
+      <h2 id="ageTitle">查询 JD 发布时间</h2>
+      <label>
+        <span id="ageUrlLabel">JD 网址</span>
+        <input id="ageUrl" type="url" placeholder="https://...">
+      </label>
+      <div class="button-row">
+        <button id="useCurrentForAge" type="button">用当前网页</button>
+        <button id="checkAge" class="primary" type="button">查询发布时间</button>
+      </div>
+      <p id="ageResult" class="status"></p>
+    </section>
+
+    <section class="box">
+      <div class="section-head">
+        <h2 id="researchSectionTitle">AI 岗位研究</h2>
+        <button id="openResearchSettings" type="button">研究设置</button>
+      </div>
+      <label>
+        <span id="researchUrlLabel">Specific JD 网址</span>
+        <input id="researchUrl" type="url" placeholder="https://...">
+      </label>
+      <div class="button-row">
+        <button id="useCurrentForResearch" type="button">用当前网页</button>
+        <button id="startResearch" class="primary" type="button">开始研究</button>
+      </div>
+      <p id="researchHint" class="hint">研究公司重点、近期动态、可能的直属上级与公开职业联系方式。</p>
+      <p id="researchStatus" class="status"></p>
+      <div id="researchResult" class="research-result" hidden></div>
+    </section>
+
+    <section class="box">
+      <div class="section-head">
+        <h2 id="profileEmailTitle">LinkedIn 找邮箱线索</h2>
+        <button id="openEmailFinderSettings" type="button">设置 Key</button>
+      </div>
+      <p id="profileEmailHint" class="hint">打开某个人的 LinkedIn 主页后点下面按钮。插件会查公开职业邮箱线索、Hunter 结果和常见公司邮箱格式。</p>
+      <button id="findProfileEmail" class="primary" type="button">从当前 Profile 查找</button>
+      <p id="profileEmailStatus" class="status"></p>
+      <div id="profileEmailResult" class="research-result" hidden></div>
+    </section>
+
+    <section class="box">
+      <h2 id="savePageTitle">保存监控页面</h2>
+      <label>
+        <span id="titleLabel">名称</span>
+        <input id="title" type="text" placeholder="比如 Google SWE jobs">
+      </label>
+      <label>
+        <span id="urlLabel">网址</span>
+        <input id="url" type="url" placeholder="https://...">
+      </label>
+      <label>
+        <span id="keywordsLabel">关键词，可选</span>
+        <input id="keywords" type="text" placeholder="software engineer, new grad">
+      </label>
+      <div class="button-row">
+        <button id="useCurrent" type="button">用当前网页</button>
+        <button id="savePage" class="primary" type="button">保存</button>
+      </div>
+      <p id="status" class="status"></p>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2 id="savedPagesTitle">已保存页面</h2>
+        <button id="checkAll" type="button">现在检查</button>
+      </div>
+      <div id="jobs" class="jobs"></div>
+    </section>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

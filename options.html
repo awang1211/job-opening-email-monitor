@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Job Monitor 设置</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="options">
+    <main>
+      <h1>Job Monitor 设置</h1>
+
+      <section class="box">
+        <h2 id="languageTitle">界面语言</h2>
+        <label>
+          <span id="languageLabel">选择语言</span>
+          <select id="appLanguage">
+            <option value="zh">中文</option>
+            <option value="en">English</option>
+          </select>
+        </label>
+        <p id="languageHint" class="hint">保存后，插件弹窗、设置页和提醒邮件会使用这个语言。</p>
+      </section>
+
+      <section class="box">
+        <h2 id="scheduleTitle">每天什么时候检查</h2>
+        <p id="scheduleText">插件会固定每天检查两次：早上 9:00 和晚上 9:00。</p>
+        <label class="checkbox">
+          <input id="useRenderedPage" type="checkbox">
+          <span id="renderedLabel">像真人打开网页一样读取内容</span>
+        </label>
+        <p id="renderedHint" class="hint">建议保持勾选。很多招聘页不是普通文本，需要先在浏览器里加载出来才能看到职位。</p>
+      </section>
+
+      <section class="box">
+        <h2 id="emailTitle">Gmail 邮件提醒</h2>
+        <label>
+          <span id="webhookLabel">Google Apps Script 链接</span>
+          <input id="emailWebhookUrl" type="url" placeholder="https://script.google.com/macros/s/.../exec">
+        </label>
+        <label>
+          <span id="emailToLabel">收件 Gmail（必填）</span>
+          <input id="emailTo" type="email" placeholder="你的完整 Gmail 地址">
+        </label>
+        <label>
+          <span id="secretLabel">邮件密钥</span>
+          <input id="emailSecret" type="text" placeholder="自己随便写一串，比如 job-alert-2026">
+        </label>
+        <div class="button-row">
+          <button id="saveSettings" class="primary" type="button">保存设置</button>
+          <button id="sendTestEmail" type="button">发测试邮件</button>
+        </div>
+        <p id="status" class="status"></p>
+      </section>
+
+      <section class="box">
+        <h2 id="researchTitle">AI 岗位研究（免费额度）</h2>
+        <p id="researchHint" class="hint">密钥只保存在这台电脑的 Chrome 插件数据里。请不要把填写过密钥的浏览器资料分享给别人。</p>
+        <label>
+          <span id="geminiLabel">Gemini API Key（必填）</span>
+          <input id="geminiApiKey" type="password" autocomplete="off" placeholder="在 Google AI Studio 免费获取">
+        </label>
+        <label>
+          <span id="braveLabel">Brave Search API Key（必填）</span>
+          <input id="braveApiKey" type="password" autocomplete="off" placeholder="在 Brave Search API 免费获取">
+        </label>
+        <label>
+          <span id="hunterLabel">Hunter API Key（可选）</span>
+          <input id="hunterApiKey" type="password" autocomplete="off" placeholder="用于查找公开工作邮箱">
+        </label>
+        <div class="button-row">
+          <a id="getGeminiKey" class="button-link" href="https://aistudio.google.com/apikey" target="_blank">获取 Gemini Key</a>
+          <a id="getBraveKey" class="button-link" href="https://api-dashboard.search.brave.com/app/keys" target="_blank">获取 Brave Key</a>
+          <a id="getHunterKey" class="button-link" href="https://hunter.io/api-keys" target="_blank">获取 Hunter Key</a>
+        </div>
+        <button id="saveResearchSettings" class="primary" type="button">保存研究设置</button>
+        <p id="researchSettingsStatus" class="status"></p>
+      </section>
+
+      <section class="box">
+        <h2 id="appsScriptTitle">怎么拿到 Google Apps Script 链接</h2>
+        <ol id="appsScriptSteps">
+          <li>打开 <a href="https://script.google.com/" target="_blank">Google Apps Script</a>。</li>
+          <li>新建项目，把 README 里的 Gmail 脚本复制进去。</li>
+          <li>点 Deploy，选择 Web app。</li>
+          <li>Execute as 选择 Me。</li>
+          <li>Who has access 选择 Anyone。</li>
+          <li>复制生成的 Web app URL，粘到上面的输入框。</li>
+        </ol>
+      </section>
+    </main>
+
+    <script src="options.js"></script>
+  </body>
+</html>

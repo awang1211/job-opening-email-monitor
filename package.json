@@ -1,0 +1,14 @@
+{
+  "name": "job-opening-email-monitor",
+  "version": "1.3.7",
+  "private": true,
+  "description": "Local Chrome job-page monitoring and optional research tools",
+  "scripts": {
+    "check": "python3 scripts/check.py",
+    "test": "node --test scripts/behavior.test.cjs",
+    "package": "python3 scripts/package.py"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
