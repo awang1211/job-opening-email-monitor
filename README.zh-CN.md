@@ -3,9 +3,18 @@
 一个帮你持续追踪已筛选招聘页面的 Chrome 插件。
 
 **用户自行先筛选值得关注的机会，插件负责后续重复检查，并按照用户设定的频率持续推送Job Openings网页至用户邮箱。  
-以最快的速度关注到梦司的岗位更新。**
+以最快的速度关注到梦司的岗位更新。**  
 
 [English](README.md) · [详细安装配置](docs/SETUP.zh-CN.md) · [技术结构](docs/ARCHITECTURE.md) · [隐私说明](PRIVACY.md)
+
+## 用户指南（PDF）
+
+点击下方 PDF，查看带界面截图的安装、配置和使用指南：
+
+- [中文用户指南（PDF）](docs/USER-GUIDE.zh-CN.pdf)
+- [English User Guide (PDF)](docs/USER-GUIDE.en.pdf)
+
+当前指南使用插件界面渲染的演示截图。
 
 ## 功能
 
